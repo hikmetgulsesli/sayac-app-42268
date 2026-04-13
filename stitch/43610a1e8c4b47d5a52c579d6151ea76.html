@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#131313",
+                    "on-primary-fixed": "#004a22",
+                    "tertiary-container": "#fc867c",
+                    "on-tertiary-fixed": "#230001",
+                    "on-surface": "#e7e5e5",
+                    "error-container": "#7f2927",
+                    "surface-bright": "#2b2c2c",
+                    "primary-container": "#005227",
+                    "on-primary": "#004b23",
+                    "outline-variant": "#484848",
+                    "on-primary-fixed-variant": "#006a34",
+                    "primary-fixed": "#83fba5",
+                    "inverse-on-surface": "#565555",
+                    "tertiary-fixed": "#fc867c",
+                    "inverse-surface": "#fcf9f8",
+                    "outline": "#767575",
+                    "on-primary-container": "#71e894",
+                    "on-tertiary-container": "#580a0a",
+                    "primary": "#66dd8b",
+                    "secondary-dim": "#8fa0b0",
+                    "tertiary-fixed-dim": "#ec7a70",
+                    "on-secondary": "#12222f",
+                    "primary-dim": "#58cf7e",
+                    "on-secondary-container": "#b1c1d3",
+                    "tertiary-dim": "#ef7c72",
+                    "inverse-primary": "#006e36",
+                    "on-tertiary": "#671614",
+                    "on-secondary-fixed": "#31414f",
+                    "secondary": "#8fa0b0",
+                    "error": "#ee7d77",
+                    "surface": "#0e0e0e",
+                    "on-error-container": "#ff9993",
+                    "surface-variant": "#252626",
+                    "on-surface-variant": "#acabaa",
+                    "background": "#0e0e0e",
+                    "secondary-fixed": "#d4e4f6",
+                    "surface-container": "#191a1a",
+                    "surface-container-high": "#1f2020",
+                    "secondary-container": "#2d3d4b",
+                    "surface-container-lowest": "#000000",
+                    "tertiary": "#ff9b91",
+                    "primary-fixed-dim": "#75ec98",
+                    "error-dim": "#bb5551",
+                    "on-background": "#e7e5e5",
+                    "surface-tint": "#66dd8b",
+                    "on-tertiary-fixed-variant": "#651412",
+                    "on-secondary-fixed-variant": "#4d5d6c",
+                    "surface-dim": "#0e0e0e",
+                    "surface-container-highest": "#252626",
+                    "on-error": "#490106",
+                    "secondary-fixed-dim": "#c6d6e8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full bg-[#0e0e0e] flex justify-between items-center px-6 py-4 w-full z-10">
+<div class="font-['Space_Grotesk'] tracking-widest text-xl font-bold text-[#e7e5e5]">
+            CHRONOGRAPH
+        </div>
+<div class="flex items-center gap-4">
+<button class="text-[#484848] hover:bg-[#2b2c2c] transition-colors duration-300 p-2 rounded-full scale-95 active:duration-100">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+</button>
+</div>
+</header>
+<!-- Main Counter Content (Background Context) -->
+<main class="min-h-screen flex flex-col items-center justify-center px-6 pt-20">
+<!-- Digital Chronograph Display -->
+<div class="relative w-full max-w-lg aspect-square flex flex-col items-center justify-center bg-surface-container-lowest rounded-[2rem] shadow-inner mb-8">
+<span class="absolute top-8 left-10 font-headline text-primary opacity-20 tracking-tighter text-sm uppercase">Manual Count</span>
+<div class="font-headline text-[12rem] font-medium leading-none tabular-nums text-on-surface tracking-tighter">
+                42
+            </div>
+<div class="mt-4 font-headline text-outline tracking-widest uppercase text-xs">Total Sessions</div>
+</div>
+<!-- Tactile Controls -->
+<div class="flex items-center gap-8 w-full max-w-sm">
+<button class="flex-1 h-20 bg-secondary-container text-on-secondary-container rounded-xl flex items-center justify-center hover:bg-surface-bright transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-3xl" data-icon="remove">remove</span>
+</button>
+<button class="flex-[2] h-24 bg-gradient-to-br from-primary to-primary-container rounded-xl flex items-center justify-center shadow-lg active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-4xl text-on-primary" data-icon="add" style="font-variation-settings: 'wght' 600;">add</span>
+</button>
+</div>
+<button class="mt-12 text-tertiary font-label uppercase tracking-widest text-xs hover:text-error-container transition-colors duration-300">
+            Reset Counter
+        </button>
+</main>
+<!-- Overlay: Reset Confirmation Dialog (The Modal) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center px-6">
+<!-- Backdrop Blur and Dim -->
+<div class="absolute inset-0 bg-surface-container-lowest/80 backdrop-blur-xl"></div>
+<!-- Modal Content Box -->
+<div class="relative w-full max-w-md bg-surface-container-highest/70 backdrop-blur-md rounded-2xl p-8 border border-outline-variant/15 shadow-2xl flex flex-col items-center text-center">
+<!-- Warning Icon -->
+<div class="w-16 h-16 rounded-full bg-error-container/20 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="restart_alt">restart_alt</span>
+</div>
+<!-- Message -->
+<h2 class="font-headline text-2xl font-semibold text-on-surface mb-3 tracking-tight">
+                Sıfırla Onay Dialogu
+            </h2>
+<p class="font-body text-on-surface-variant text-base mb-10 leading-relaxed">
+                Sayacı sıfırlamak istediğinize emin misiniz? <br/>
+<span class="text-xs uppercase tracking-widest opacity-50 font-label mt-2 block">Bu işlem geri alınamaz.</span>
+</p>
+<!-- Action Cluster -->
+<div class="grid grid-cols-2 gap-4 w-full">
+<button class="py-4 px-6 rounded-lg bg-surface-bright text-on-surface font-semibold text-sm tracking-wide hover:bg-[#3d3e3e] transition-all active:scale-[0.98]">
+                    İptal
+                </button>
+<button class="py-4 px-6 rounded-lg bg-tertiary text-on-tertiary font-bold text-sm tracking-wide hover:shadow-[0_0_20px_rgba(255,155,145,0.3)] transition-all active:scale-[0.98]">
+                    Sıfırla
+                </button>
+</div>
+</div>
+</div>
+<!-- Footer Anchor -->
+<footer class="fixed bottom-0 w-full pb-8 bg-[#0e0e0e] flex flex-col items-center justify-center gap-2 w-full z-10">
+<p class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#484848]">
+            v1.0.4 Editorial Precision
+        </p>
+<nav class="flex gap-4">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#484848] hover:text-[#66dd8b]" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#484848] hover:text-[#66dd8b]" href="#">Terms</a>
+</nav>
+</footer>
+</body></html>

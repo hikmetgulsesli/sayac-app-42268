@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "surface-container-low": "#131313",
+                  "on-primary-fixed": "#004a22",
+                  "tertiary-container": "#fc867c",
+                  "on-tertiary-fixed": "#230001",
+                  "on-surface": "#e7e5e5",
+                  "error-container": "#7f2927",
+                  "surface-bright": "#2b2c2c",
+                  "primary-container": "#005227",
+                  "on-primary": "#004b23",
+                  "outline-variant": "#484848",
+                  "on-primary-fixed-variant": "#006a34",
+                  "primary-fixed": "#83fba5",
+                  "inverse-on-surface": "#565555",
+                  "tertiary-fixed": "#fc867c",
+                  "inverse-surface": "#fcf9f8",
+                  "outline": "#767575",
+                  "on-primary-container": "#71e894",
+                  "on-tertiary-container": "#580a0a",
+                  "primary": "#66dd8b",
+                  "secondary-dim": "#8fa0b0",
+                  "tertiary-fixed-dim": "#ec7a70",
+                  "on-secondary": "#12222f",
+                  "primary-dim": "#58cf7e",
+                  "on-secondary-container": "#b1c1d3",
+                  "tertiary-dim": "#ef7c72",
+                  "inverse-primary": "#006e36",
+                  "on-tertiary": "#671614",
+                  "on-secondary-fixed": "#31414f",
+                  "secondary": "#8fa0b0",
+                  "error": "#ee7d77",
+                  "surface": "#0e0e0e",
+                  "on-error-container": "#ff9993",
+                  "surface-variant": "#252626",
+                  "on-surface-variant": "#acabaa",
+                  "background": "#0e0e0e",
+                  "secondary-fixed": "#d4e4f6",
+                  "surface-container": "#191a1a",
+                  "surface-container-high": "#1f2020",
+                  "secondary-container": "#2d3d4b",
+                  "surface-container-lowest": "#000000",
+                  "tertiary": "#ff9b91",
+                  "primary-fixed-dim": "#75ec98",
+                  "error-dim": "#bb5551",
+                  "on-background": "#e7e5e5",
+                  "surface-tint": "#66dd8b",
+                  "on-tertiary-fixed-variant": "#651412",
+                  "on-secondary-fixed-variant": "#4d5d6c",
+                  "surface-dim": "#0e0e0e",
+                  "surface-container-highest": "#252626",
+                  "on-error": "#490106",
+                  "secondary-fixed-dim": "#c6d6e8"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "fontFamily": {
+                  "headline": ["Space Grotesk"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #0e0e0e;
+      color: #e7e5e5;
+    }
+  </style>
+</head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Anchor -->
+<nav class="fixed top-0 w-full bg-[#0e0e0e] flex justify-between items-center px-6 py-4 z-50">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center p-2 rounded-lg text-[#484848] hover:bg-[#2b2c2c] transition-colors duration-300 scale-95 active:duration-100">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<span class="font-['Space_Grotesk'] text-xl font-bold text-[#e7e5e5] tracking-widest">Chronograph</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#484848] hover:bg-[#2b2c2c] p-2 rounded-lg transition-colors cursor-pointer" data-icon="info" style="font-variation-settings: 'FILL' 1;">info</span>
+</div>
+</nav>
+<main class="min-h-screen pt-24 pb-20 px-6 max-w-2xl mx-auto flex flex-col justify-center">
+<!-- Title Section -->
+<header class="mb-12">
+<h1 class="font-headline text-5xl font-bold tracking-tight text-on-background mb-2">Hakkında</h1>
+<div class="h-1 w-12 bg-primary rounded-full"></div>
+</header>
+<!-- Content Bento Grid-ish Layout -->
+<div class="space-y-6">
+<!-- Version & Main Intro Card -->
+<section class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/15 transition-all hover:bg-surface-container">
+<div class="flex items-start justify-between">
+<div>
+<h2 class="font-headline text-2xl font-semibold text-primary mb-2">Sayaç App v1.0.4</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">Minimalist ve şık bir sayaç deneyimi.</p>
+</div>
+<div class="p-3 bg-primary-container/20 rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="timer">timer</span>
+</div>
+</div>
+</section>
+<!-- Features Description -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-high p-6 rounded-xl border border-outline-variant/10">
+<div class="mb-4">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="settings_input_component">settings_input_component</span>
+</div>
+<h3 class="font-headline text-lg font-medium text-on-surface mb-2">Fonksiyonel Tasarım</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+            Artır, azalt ve sıfırla özellikleri ile günlük ihtiyaçlarınız için tasarlandı.
+          </p>
+</div>
+<div class="bg-surface-container-high p-6 rounded-xl border border-outline-variant/10">
+<div class="mb-4">
+<span class="material-symbols-outlined text-tertiary text-2xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline text-lg font-medium text-on-surface mb-2">Editorial Hassasiyet</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+            Zamanı ve sayıları değerli veri olarak işleyen, cihaz hissi veren bir arayüz.
+          </p>
+</div>
+</section>
+<!-- Aesthetic Filler/Image Section -->
+<div class="relative h-48 rounded-xl overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent z-10"></div>
+<img alt="Minimalist desk setup" class="w-full h-full object-cover grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-60 transition-all duration-700" data-alt="Close-up of a high-end vintage mechanical watch mechanism with glowing emerald ambient lighting in a dark professional studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCujTQWLXMH0uMuKC7yFG4raMPuNhOpPDD9LhEBp8iIfj0DBQiLspiDIF_asCrF8z5wb3zAE3jKXVugCWy2S2o6gcqccuhMCdFfnwjgqUrf-BAyt4CPhvp9_-scbKMRxRnbpTcB-RoiFwqeZ9MwxHSSQ5d4zay8qqgK9RH3IpWA9e65b9mOPLqkAAjj0czhm40yyVoK3d5zfV8iiPcw1BBUgPHZMbdYaBUbc43aoRM7kpL8YtlkgTiI0sHMkVkfmF9WNRryy1cQKvs"/>
+<div class="absolute bottom-4 left-6 z-20">
+<p class="font-headline text-xs uppercase tracking-widest text-on-surface-variant opacity-80">Görsel Hassasiyet</p>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-8">
+<button class="w-full py-4 bg-surface-bright text-on-surface font-headline font-semibold rounded-lg hover:bg-primary hover:text-on-primary transition-all duration-300 flex items-center justify-center gap-2 group">
+<span class="material-symbols-outlined text-sm group-hover:-translate-x-1 transition-transform" data-icon="arrow_back">arrow_back</span>
+          Geri Dön
+        </button>
+</div>
+</div>
+</main>
+<!-- Footer Anchor -->
+<footer class="w-full pb-8 flex flex-col items-center justify-center gap-2 bg-[#0e0e0e]">
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#484848]">v1.0.4 Editorial Precision</span>
+<div class="flex gap-4">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#484848] hover:text-[#66dd8b] transition-colors duration-300" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#484848] hover:text-[#66dd8b] transition-colors duration-300" href="#">Terms</a>
+</div>
+</footer>
+</body></html>
